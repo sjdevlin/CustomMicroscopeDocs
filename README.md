@@ -18,6 +18,13 @@ This repository is a code-as-docs system for the Temika microscope user guide, c
 - `docs/maintenance.md`
 - `docs/documentation-maintenance.md`
 
+## Viewing the documents via a browser
+
+The documents can be viewed as html here: 
+https://sjdevlin.github.io/CustomMicroscopeDocs/
+
+This should reflect all committed changes - but may require a few minutes to update due to caching.
+
 ## Local preview
 
 ```bash
