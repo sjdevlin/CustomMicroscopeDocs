@@ -20,6 +20,8 @@ This site is a MkDocs documentation repository hosted from GitHub and published 
 
 ## Local preview
 
+No real need to view the pages on a local server - you can always preview what your changes will look like in VS code by pressing Ctrl+Shift+V (Cmd+Shift+V on Mac) - this will toggle the code editor and the preview screen so you can see the impact of any markup or content changes in real time.
+
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate
@@ -27,19 +29,3 @@ pip install -r requirements.txt
 mkdocs serve
 ```
 
-## What "code as docs" means here
-
-This project does not treat documentation as a separate artifact. The docs sit alongside the source materials that define how the microscope is actually used:
-
-- GUI screenshots from the ODT manuals
-- XML scripts such as `temika.xml` and `scriptfile.xml`
-- Python control code such as `temika_comms.py` and the controller modules
-
-When control logic changes, update the matching documentation page in the same revision. The goal is to keep operational guidance, example code, and actual automation syntax aligned.
-
-## Practical rules for future editors
-
-- Prefer short, explicit operating instructions over generic prose.
-- Keep file and command names literal: `temika`, XML tags, camera feature names, and axis names should match the real system.
-- If a screenshot cannot be extracted cleanly, leave a visible placeholder with the intended filename and caption.
-- Record unknown optical specifications as `TODO` tables rather than guessing.
